@@ -53,7 +53,6 @@ Znów na maszynie z katalogu /home/ubuntu/zip-app:
 `docker-compose down`
 > ...chwilka
 `docker-compose up --build -d`
-> ...chwilka
 
 > Żeby sprawdzić czy wszystko sie zbudowało:
 > docker-compose logs -f
