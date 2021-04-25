@@ -1,14 +1,14 @@
 # SZYBKI OPIS KATALOGÓW NA MASZYNIE
 
-`_/home/ubuntu/zip-app`     -> root
+`/home/ubuntu/zip-app`     -> root
 
-`_~/zip-app/frontend`        -> root fronta
+`~/zip-app/frontend`        -> root fronta
 
-_~/zip-app/frontend/nginx_   -> konfiguracja nginxa
+`~/zip-app/frontend/nginx`   -> konfiguracja nginxa
 
-_~/zip-app/backend_          -> root backendu
+`~/zip-app/backend`          -> root backendu
 
-_~/zip-app/neo4j_            -> backup danych z neo, lepiej nie usuwać ale mam też lokalnie, całość aktualizuje
+`~/zip-app/neo4j`            -> backup danych z neo, lepiej nie usuwać ale mam też lokalnie, całość aktualizuje
                               się automatycznie, bo jest ustawiony wolumen 
                               (będę kopiował do siebie co pare dni, Ty też sobie skopiuj to Ci pokażę,
                               jak tego z dockerem używać jak sie złapiemy, pewnie masz też jakąś opcję na
