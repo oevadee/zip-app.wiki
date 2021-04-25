@@ -1,8 +1,8 @@
 # SZYBKI OPIS KATALOGÓW NA MASZYNIE
 
-_/home/ubuntu/zip-app_     -> root
+`_/home/ubuntu/zip-app`     -> root
 
-_~/zip-app/frontend_        -> root fronta
+`_~/zip-app/frontend`        -> root fronta
 
 _~/zip-app/frontend/nginx_   -> konfiguracja nginxa
 
@@ -40,26 +40,35 @@ _~/zip-app/neo4j_            -> backup danych z neo, lepiej nie usuwać ale mam 
 ### DEPLOY FRONTA MINI TUTORIAL
 
 Na maszynie:
+
 `cd zip-app/frontend/`
+
 `rm -rf dist`
 
 Lokalnie:
+
 `cd zip-app/frontend/`
+
 `yarn install`
+
 `yarn build`
+
 `scp -i /path/to/zip-app.pem -r dist ubuntu@13.59.237.105:/home/ubuntu/zip-app/frontend`
 
 Znów na maszynie z katalogu /home/ubuntu/zip-app:
+
 `docker-compose down`
+
 > ...chwilka
 
 `docker-compose up --build -d`
+
 > ...chwilka
 
 > Żeby sprawdzić czy wszystko sie zbudowało:
-> docker-compose logs -f
-> ^C żeby z tego wyjść
+`docker-compose logs -f`
 
+> ^c żeby z tego wyjść
 
 ### DEPLOY BACKENDU MINI TUTORIAL
 
@@ -75,10 +84,15 @@ Lokalnie:
 
 Znów na maszynie w katalogu _/home/ubuntu/zip-app_:
 `docker-compose down`
+
 > ...chwilka
+
 `docker-compose up --build -d`
+
 > ..chwilka
+
 `docker-compose logs -f `
+
 > ^C żeby z tego wyjść
 
 **I śmiga**
