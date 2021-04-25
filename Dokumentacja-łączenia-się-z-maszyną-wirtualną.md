@@ -47,7 +47,7 @@ Lokalnie:
 `cd zip-app/frontend/`
 `yarn install`
 `yarn build`
-`scp -i /path/to/zip-app.pem -r dist ubuntu@13.59.237.105:/homr/ubuntu/zip-app/frontend`
+`scp -i /path/to/zip-app.pem -r dist ubuntu@13.59.237.105:/home/ubuntu/zip-app/frontend`
 
 Znów na maszynie z katalogu /home/ubuntu/zip-app:
 `docker-compose down`
