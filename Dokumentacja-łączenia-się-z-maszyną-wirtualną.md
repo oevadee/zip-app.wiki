@@ -83,6 +83,7 @@ Lokalnie:
 >     opcji na coś w stylu .sshignore :(
 
 Znów na maszynie w katalogu _/home/ubuntu/zip-app_:
+
 `docker-compose down`
 
 > ...chwilka
